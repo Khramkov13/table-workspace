@@ -1,0 +1,3 @@
+# Ignore the app repositories — they are independent git repos
+table-template/
+table-database/
